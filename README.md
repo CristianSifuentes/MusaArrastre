@@ -9,3 +9,12 @@ dotnet add
 dotnet build
 
 # paso 1 el vacio
+# paso 2 dotnet new sln, la solución vacía
+
+la solucion es una lista de proyectos que compilan juntos -n MusaArrastre
+
+con SDK 11, se crea en formato .slnx, XML legible, 
+esta vacia a proposito
+
+ dotnet new sln -n MusaDemo --format slnx 
+
